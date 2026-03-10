@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.ciphervault.app-debug-31:/font_share_tech_mono.xml.flat",
+        "source": "com.ciphervault.app-main-33:/font/share_tech_mono.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_dropzone.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_dropzone.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/font_orbitron_bold.xml.flat",
+        "source": "com.ciphervault.app-main-33:/font/orbitron_bold.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_status_success.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_status_success.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_mode_btn_selected.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_mode_btn_selected.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_progress.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_progress.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_ic_file.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/ic_file.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_ic_shield.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_btn_primary.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_btn_primary.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_status_processing.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_status_processing.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/layout_activity_splash.xml.flat",
+        "source": "com.ciphervault.app-main-33:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_status_error.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_status_error.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_card.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_status_idle.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_status_idle.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_glow_ring_outer.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_glow_ring_outer.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_scan_line.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_scan_line.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_btn_secondary.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_btn_secondary.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.ciphervault.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/font_orbitron_bold_font.ttf.flat",
+        "source": "com.ciphervault.app-main-33:/font/orbitron_bold_font.ttf"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_shield_glow.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_shield_glow.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_grid.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_grid.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_mode_btn.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_mode_btn.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_glow_ring.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_glow_ring.xml"
+    },
+    {
+        "merged": "com.ciphervault.app-debug-31:/drawable_bg_mode_toggle.xml.flat",
+        "source": "com.ciphervault.app-main-33:/drawable/bg_mode_toggle.xml"
+    }
+]

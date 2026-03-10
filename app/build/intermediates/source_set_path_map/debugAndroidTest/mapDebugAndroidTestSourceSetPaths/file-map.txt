@@ -1,0 +1,6 @@
+com.ciphervault.test.app-jetified-core-1.6.1-0 /home/sun_god_nika_luffy/.gradle/caches/9.0.0/transforms/21679060474694fd51e30e55ce459841/transformed/jetified-core-1.6.1/res
+com.ciphervault.test.app-androidTest-1 /home/sun_god_nika_luffy/CipherVault/app/build/generated/res/resValues/androidTest/debug
+com.ciphervault.test.app-updated_navigation_xml-2 /home/sun_god_nika_luffy/CipherVault/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.ciphervault.test.app-mergeDebugAndroidTestResources-3 /home/sun_god_nika_luffy/CipherVault/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.ciphervault.test.app-mergeDebugAndroidTestResources-4 /home/sun_god_nika_luffy/CipherVault/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.ciphervault.test.app-debugAndroidTest-5 /home/sun_god_nika_luffy/CipherVault/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

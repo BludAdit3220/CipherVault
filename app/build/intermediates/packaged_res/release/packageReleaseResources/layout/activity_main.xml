@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="32dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="16dp">
+
+            <!-- Glowing shield icon container -->
+            <FrameLayout
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center">
+
+                <!-- Glow background -->
+                <View
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_shield_glow" />
+
+                <!-- Shield Icon -->
+                <ImageView
+                    android:id="@+id/iv_shield"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_shield"
+                    android:tint="@color/neon_cyan" />
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="CIPHER VAULT"
+                android:textColor="@color/neon_cyan"
+                android:textSize="24sp"
+                android:letterSpacing="0.25"
+                android:fontFamily="@font/orbitron_bold"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="AES-256-GCM File Encryption"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:fontFamily="@font/share_tech_mono" />
+        </LinearLayout>
+
+        <!-- Mode Selector Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/tv_mode_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ENCRYPT MODE"
+                android:textColor="@color/neon_green"
+                android:textSize="10sp"
+                android:letterSpacing="0.2"
+                android:fontFamily="@font/share_tech_mono"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_mode_toggle"
+                android:padding="4dp">
+
+                <Button
+                    android:id="@+id/btn_mode_encrypt"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="🔒 ENCRYPT"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_primary"
+                    android:fontFamily="@font/share_tech_mono"
+                    android:background="@drawable/bg_mode_btn_selected"
+                    android:stateListAnimator="@null" />
+
+                <Button
+                    android:id="@+id/btn_mode_decrypt"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="🔓 DECRYPT"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_secondary"
+                    android:fontFamily="@font/share_tech_mono"
+                    android:background="@drawable/bg_mode_btn"
+                    android:stateListAnimator="@null" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- File Selection Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TARGET FILE"
+                android:textColor="@color/neon_cyan"
+                android:textSize="10sp"
+                android:letterSpacing="0.2"
+                android:fontFamily="@font/share_tech_mono"
+                android:layout_marginBottom="10dp" />
+
+            <!-- File drop zone -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_dropzone"
+                android:padding="20dp"
+                android:layout_marginBottom="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:src="@drawable/ic_file"
+                        android:tint="@color/neon_cyan_dim"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/tv_selected_file"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="No file selected"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/share_tech_mono"
+                        android:ellipsize="middle"
+                        android:singleLine="true"
+                        android:maxWidth="240dp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <Button
+                android:id="@+id/btn_select_file"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="◈  SELECT FILE"
+                android:textColor="@color/neon_cyan"
+                android:textSize="13sp"
+                android:letterSpacing="0.1"
+                android:fontFamily="@font/share_tech_mono"
+                android:background="@drawable/bg_btn_secondary"
+                android:stateListAnimator="@null" />
+        </LinearLayout>
+
+        <!-- Password Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ENCRYPTION KEY"
+                android:textColor="@color/neon_cyan"
+                android:textSize="10sp"
+                android:letterSpacing="0.2"
+                android:fontFamily="@font/share_tech_mono"
+                android:layout_marginBottom="10dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="@color/neon_cyan_dim"
+                app:boxBackgroundColor="@color/input_bg"
+                app:hintTextColor="@color/text_secondary"
+                app:endIconMode="password_toggle"
+                app:endIconTint="@color/neon_cyan_dim"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter password (min. 6 chars)"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_secondary"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/share_tech_mono"
+                    android:inputType="textPassword"
+                    android:background="@null" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Password strength indicator -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STRENGTH:"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="9sp"
+                    android:fontFamily="@font/share_tech_mono"
+                    android:letterSpacing="0.1" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="⬛⬛⬛⬛⬛"
+                    android:textColor="@color/neon_cyan_dim"
+                    android:textSize="9sp"
+                    android:fontFamily="@font/share_tech_mono"
+                    android:id="@+id/tv_strength" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Execute Button -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp">
+
+            <!-- Scan line overlay -->
+            <View
+                android:id="@+id/scan_line"
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="@drawable/bg_scan_line"
+                android:visibility="invisible"
+                android:elevation="4dp" />
+
+            <Button
+                android:id="@+id/btn_execute"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="🔒  ENCRYPT FILE"
+                android:textColor="@color/bg_deep"
+                android:textSize="15sp"
+                android:letterSpacing="0.1"
+                android:textStyle="bold"
+                android:fontFamily="@font/orbitron_bold"
+                android:background="@drawable/bg_btn_primary"
+                android:stateListAnimator="@null" />
+        </FrameLayout>
+
+        <!-- Progress Bar -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginBottom="14dp"
+            android:progressDrawable="@drawable/bg_progress"
+            android:visibility="gone"
+            android:max="100" />
+
+        <!-- Status Card -->
+        <LinearLayout
+            android:id="@+id/status_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_status_idle"
+            android:padding="14dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="14dp">
+
+            <View
+                android:layout_width="3dp"
+                android:layout_height="match_parent"
+                android:background="@color/neon_cyan"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:id="@+id/tv_status"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Ready. Select a file and enter a password to begin."
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:fontFamily="@font/share_tech_mono"
+                android:lineSpacingMultiplier="1.3" />
+        </LinearLayout>
+
+        <!-- Info strip -->
+        <LinearLayout
+            android:id="@+id/ll_hex_stream"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SHA-256  ·  AES-256-GCM  ·  PBKDF2  ·  65536 ITERATIONS  ·  128-BIT TAG"
+                android:textColor="@color/text_dimmed"
+                android:textSize="8sp"
+                android:letterSpacing="0.1"
+                android:gravity="center"
+                android:fontFamily="@font/share_tech_mono" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_deep">
+
+    <!-- Grid lines background -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_grid" />
+
+    <!-- Outer glow ring 2 -->
+    <View
+        android:id="@+id/glow_ring2"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_glow_ring_outer"
+        android:alpha="0" />
+
+    <!-- Glow ring 1 -->
+    <View
+        android:id="@+id/glow_ring"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_glow_ring"
+        android:alpha="0" />
+
+    <!-- Center logo -->
+    <ImageView
+        android:id="@+id/iv_splash_logo"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="80dp"
+        android:src="@drawable/ic_shield"
+        android:tint="@color/neon_cyan"
+        android:alpha="0" />
+
+    <!-- Text content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="140dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tv_splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CIPHER VAULT"
+            android:textColor="@color/neon_cyan"
+            android:textSize="32sp"
+            android:letterSpacing="0.3"
+            android:fontFamily="@font/orbitron_bold"
+            android:textStyle="bold"
+            android:alpha="0" />
+
+        <TextView
+            android:id="@+id/tv_splash_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="FILE ENCRYPTION SYSTEM"
+            android:textColor="@color/neon_green"
+            android:textSize="12sp"
+            android:letterSpacing="0.25"
+            android:fontFamily="@font/share_tech_mono"
+            android:alpha="0" />
+
+        <View
+            android:layout_width="120dp"
+            android:layout_height="1dp"
+            android:background="@color/neon_cyan_dim"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:id="@+id/tv_splash_tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AES-256-GCM · Military Grade Encryption"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp"
+            android:fontFamily="@font/share_tech_mono"
+            android:alpha="0" />
+    </LinearLayout>
+
+    <!-- Bottom version text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:text="v1.0.0  ·  SECURE EDITION"
+        android:textColor="@color/text_dimmed"
+        android:textSize="9sp"
+        android:fontFamily="@font/share_tech_mono"
+        android:letterSpacing="0.1" />
+
+</FrameLayout>

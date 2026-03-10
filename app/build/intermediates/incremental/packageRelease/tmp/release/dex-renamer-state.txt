@@ -1,0 +1,4 @@
+#Tue Mar 10 00:00:24 IST 2026
+base.0=/home/sun_god_nika_luffy/CipherVault/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

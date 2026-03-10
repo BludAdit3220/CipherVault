@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FONT SETUP INSTRUCTIONS
+    =======================
+    Download "Share Tech Mono" from Google Fonts:
+    https://fonts.google.com/specimen/Share+Tech+Mono
+
+    1. Download ShareTechMono-Regular.ttf
+    2. Rename to: share_tech_mono.ttf
+    3. Place in: app/src/main/res/font/share_tech_mono.ttf
+
+    This monospace font is used for all body text, status messages,
+    labels, and code-like UI elements for the terminal aesthetic.
+-->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <font
+        app:fontStyle="normal"
+        app:fontWeight="400"
+        app:font="@font/share_tech_mono" />
+</font-family>

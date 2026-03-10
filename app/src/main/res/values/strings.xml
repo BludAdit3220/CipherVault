@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CipherVault</string>
+    <string name="encrypt_mode">Encrypt Mode</string>
+    <string name="decrypt_mode">Decrypt Mode</string>
+    <string name="select_file">Select File</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="encrypt_file">Encrypt File</string>
+    <string name="decrypt_file">Decrypt File</string>
+    <string name="status_ready">Ready. Select a file and enter a password to begin.</string>
+    <string name="status_processing">Processing…</string>
+    <string name="status_success">Operation completed successfully.</string>
+    <string name="status_error">An error occurred.</string>
+    <string name="permission_rationale">Storage permission is required to save encrypted/decrypted files to Downloads.</string>
+    <string name="file_saved_downloads">File saved to Downloads folder.</string>
+    <string name="algorithm_info">AES-256-GCM · PBKDF2 · 65536 Iterations</string>
+</resources>

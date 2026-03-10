@@ -1,0 +1,3 @@
+com.ciphervault.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

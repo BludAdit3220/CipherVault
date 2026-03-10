@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FONT SETUP INSTRUCTIONS
+    =======================
+    Download "Orbitron Bold" from Google Fonts:
+    https://fonts.google.com/specimen/Orbitron
+
+    1. Download Orbitron-Bold.ttf
+    2. Rename to: orbitron_bold.ttf
+    3. Place in: app/src/main/res/font/orbitron_bold.ttf
+
+    This font is used for headers, buttons, and the app title.
+    It has a distinctive sci-fi / cyberpunk aesthetic.
+-->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <font
+        app:fontStyle="normal"
+        app:fontWeight="700"
+        app:font="@font/orbitron_bold" />
+</font-family>
